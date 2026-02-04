@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet&Style | Loja Virtual</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-indigo-600 flex items-center gap-2">
+                <span>🐾</span> Pet&Style
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold">
+                <a href="#home" class="hover:text-indigo-600 transition">Home</a>
+                <a href="#produtos" class="hover:text-indigo-600 transition">Produtos</a>
+                <a href="#depoimentos" class="hover:text-indigo-600 transition">Depoimentos</a>
+                <a href="#contato" class="hover:text-indigo-600 transition">Contato</a>
+            </div>
+            <button class="md:hidden text-2xl text-indigo-600">☰</button>
+        </nav>
+    </header>
+
+    <section id="home" class="relative bg-indigo-700 py-16 md:py-24 overflow-hidden">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-center md:text-left z-10">
+                <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight mb-6">
+                    Estilo e conforto para o seu melhor amigo.
+                </h1>
+                <p class="text-indigo-100 text-lg mb-8">
+                    Produtos selecionados para pets que não abrem mão de uma boa tendência.
+                </p>
+                <a href="#produtos" class="inline-block bg-white text-indigo-700 px-8 py-4 rounded-lg font-bold hover:bg-indigo-100 transition shadow-lg">
+                    Comprar Agora
+                </a>
+            </div>
+            <div class="md:w-1/2 w-full">
+                <img src="img/banner.jpg" alt="Abraço Pet" class="rounded-3xl shadow-2xl border-4 border-indigo-500/30 w-full object-cover h-[450px]">
+            </div>
+        </div>
+    </section>
+
+    <section id="produtos" class="container mx-auto px-6 py-20">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Destaques da Semana</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition-transform duration-300">
+                <img src="img/gato-coleira.jpg" class="w-full h-64 object-cover" alt="Coleira Premium">
+                <div class="p-6 text-center">
+                    <h3 class="font-bold text-xl mb-2 text-indigo-900">Coleira Blue Bell</h3>
+                    <p class="text-gray-600 text-sm mb-4">Segurança com um toque de classe.</p>
+                    <span class="text-indigo-600 font-bold text-lg">R$ 59,90</span>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition-transform duration-300">
+                <img src="img/cachorro-passeio.jpg" class="w-full h-64 object-cover" alt="Peitoral Passeio">
+                <div class="p-6 text-center">
+                    <h3 class="font-bold text-xl mb-2 text-indigo-900">Kit Passeio Luxo</h3>
+                    <p class="text-gray-600 text-sm mb-4">Design moderno e super resistente.</p>
+                    <span class="text-indigo-600 font-bold text-lg">R$ 89,90</span>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition-transform duration-300">
+                <img src="img/gato-brinquedo.jpg" class="w-full h-64 object-cover" alt="Brinquedo Pet">
+                <div class="p-6 text-center">
+                    <h3 class="font-bold text-xl mb-2 text-indigo-900">Mordedor Ultra</h3>
+                    <p class="text-gray-600 text-sm mb-4">Diversão garantida e muito segura.</p>
+                    <span class="text-indigo-600 font-bold text-lg">R$ 35,00</span>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition-transform duration-300">
+                <img src="img/gato-dormindo.jpg" class="w-full h-64 object-cover" alt="Caminha Soft">
+                <div class="p-6 text-center">
+                    <h3 class="font-bold text-xl mb-2 text-indigo-900">Cama Snooze Soft</h3>
+                    <p class="text-gray-600 text-sm mb-4">O descanso que seu pet merece.</p>
+                    <span class="text-indigo-600 font-bold text-lg">R$ 149,90</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="depoimentos" class="bg-indigo-50 py-20 px-6">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-12">Depoimentos dos Clientes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm italic">
+                    "O material é impecável. Minha gata amou a nova coleira!"
+                    <span class="block mt-4 font-bold text-indigo-600">— Mariana Oliveira</span>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm italic">
+                    "Entrega rápida e produtos muito bem embalados. Nota 10!"
+                    <span class="block mt-4 font-bold text-indigo-600">— Marcos Santos</span>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm italic">
+                    "A cama é super macia, meu pet não quer saber de outra coisa."
+                    <span class="block mt-4 font-bold text-indigo-600">— Juliana Lima</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="container mx-auto px-6 py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6 text-indigo-900">Fale Conosco</h2>
+                <p class="text-gray-600 mb-6 font-medium">Dúvidas sobre produtos ou entregas? Nossa equipe está pronta para ajudar.</p>
+                <div class="space-y-4 text-lg">
+                    <p><strong>📧 E-mail:</strong> contato@petstyle.com</p>
+                    <p><strong>📞 Tel:</strong> (11) 9999-8888</p>
+                </div>
+            </div>
+            <form class="bg-white p-8 rounded-2xl shadow-xl border border-gray-100 space-y-4">
+                <input type="text" placeholder="Seu Nome" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-indigo-500 outline-none transition-all">
+                <input type="email" placeholder="Seu E-mail" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-indigo-500 outline-none transition-all">
+                <textarea placeholder="Sua Mensagem" rows="3" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-indigo-500 outline-none transition-all"></textarea>
+                <button type="button" class="w-full bg-indigo-600 text-white font-bold py-3 rounded-lg hover:bg-indigo-700 transition shadow-md">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-10 text-center">
+        <p class="text-gray-400">&copy; 2026 Pet&Style. Atividade Prática Tailwind CSS.</p>
+    </footer>
+
+</body>
+</html>
